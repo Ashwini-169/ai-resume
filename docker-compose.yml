@@ -1,0 +1,138 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15
+    container_name: airesume-postgres
+    environment:
+      POSTGRES_DB: airesume
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+      - ./database/seed_data.sql:/docker-entrypoint-initdb.d/02-seed.sql
+    networks:
+      - airesume-network
+
+  # Redis for caching
+  redis:
+    image: redis:7-alpine
+    container_name: airesume-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - airesume-network
+
+  # Backend FastAPI Service
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: airesume-backend
+    environment:
+      - DATABASE_URL=postgresql://postgres:password@postgres:5432/airesume
+      - REDIS_URL=redis://redis:6379
+      - SECRET_KEY=your-secret-key-change-in-production
+      - ENVIRONMENT=development
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+      - uploads_data:/app/uploads
+    depends_on:
+      - postgres
+      - redis
+    networks:
+      - airesume-network
+    restart: unless-stopped
+
+  # Upskilling Flask Service
+  upskilling:
+    build:
+      context: ./upskilling
+      dockerfile: Dockerfile
+    container_name: airesume-upskilling
+    environment:
+      - SECRET_KEY=your-secret-key-change-in-production
+      - ENVIRONMENT=development
+      - CORS_ORIGINS=http://localhost:3000,http://localhost:8000
+    ports:
+      - "5001:5001"
+    volumes:
+      - ./upskilling:/app
+    networks:
+      - airesume-network
+    restart: unless-stopped
+
+  # Frontend React Application
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: airesume-frontend
+    environment:
+      - REACT_APP_API_URL=http://localhost:8000
+      - REACT_APP_UPSKILLING_URL=http://localhost:5001
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      - backend
+      - upskilling
+    networks:
+      - airesume-network
+    restart: unless-stopped
+
+  # Nginx Reverse Proxy (Optional for production)
+  nginx:
+    image: nginx:alpine
+    container_name: airesume-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+      - ./nginx/ssl:/etc/nginx/ssl
+    depends_on:
+      - frontend
+      - backend
+      - upskilling
+    networks:
+      - airesume-network
+    profiles:
+      - production
+
+volumes:
+  postgres_data:
+    driver: local
+  redis_data:
+    driver: local
+  uploads_data:
+    driver: local
+
+networks:
+  airesume-network:
+    driver: bridge
+
+# Development overrides
+x-development: &development
+  environment:
+    - FLASK_ENV=development
+    - CHOKIDAR_USEPOLLING=true
+  volumes:
+    - .:/workspace
+  command: npm start
+
+# Production overrides
+x-production: &production
+  environment:
+    - NODE_ENV=production
+  command: npm run build && serve -s build
