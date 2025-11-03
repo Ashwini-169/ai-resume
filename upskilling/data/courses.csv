@@ -1,0 +1,63 @@
+skill,title,platform,url,rating,duration,level,price
+python,Python for Everybody,University of Michigan via Coursera,https://www.coursera.org/learn/python,4.8,4 weeks,beginner,0
+python,Complete Python Bootcamp,Udemy,https://www.udemy.com/course/complete-python-bootcamp,4.6,22 hours,beginner,19.99
+python,Python for Data Science,IBM via Coursera,https://www.coursera.org/learn/python-for-applied-data-science,4.7,5 weeks,intermediate,0
+javascript,JavaScript: The Complete Guide,Udemy,https://www.udemy.com/course/javascript-the-complete-guide,4.7,27 hours,beginner,19.99
+javascript,Modern JavaScript From The Beginning,Udemy,https://www.udemy.com/course/modern-javascript-from-the-beginning,4.7,21 hours,beginner,19.99
+javascript,JavaScript Algorithms and Data Structures,freeCodeCamp,https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures,4.8,300 hours,intermediate,0
+react,React - The Complete Guide,Udemy,https://www.udemy.com/course/react-the-complete-guide-incl-redux,4.7,48 hours,intermediate,19.99
+react,Modern React with Redux,Udemy,https://www.udemy.com/course/react-redux,4.7,20 hours,intermediate,19.99
+react,React 18 - Complete Guide,Academind via YouTube,https://www.youtube.com/playlist?list=PL55Ri953tB4a5I8K4s8k3xJY5F_8z5x2z,4.6,8 hours,intermediate,0
+node.js,Node.js - The Complete Guide,Udemy,https://www.udemy.com/course/nodejs-the-complete-guide,4.7,40 hours,intermediate,19.99
+node.js,Learn Node.js,freeCodeCamp,https://www.freecodecamp.org/learn/nodejs/,4.8,30 hours,beginner,0
+node.js,Building REST APIs with Node.js,LinkedIn Learning,https://www.linkedin.com/learning/building-rest-apis-with-node-js,4.5,3 hours,intermediate,29.99
+aws,AWS Certified Solutions Architect,Udemy,https://www.udemy.com/course/aws-certified-solutions-architect-associate,4.6,26 hours,beginner,19.99
+aws,AWS Cloud Practitioner,Whizlabs,https://www.whizlabs.com/aws-certified-cloud-practitioner,4.4,12 hours,beginner,89.99
+aws,AWS for Developers,Coursera,https://www.coursera.org/specializations/aws-cloud-architecting,4.7,4 months,intermediate,0
+docker,Docker & Kubernetes - Complete Guide,Udemy,https://www.udemy.com/course/docker-kubernetes-the-complete-guide,4.7,26 hours,intermediate,19.99
+docker,Docker for Beginners,Nana Janashia via YouTube,https://www.youtube.com/playlist?list=PLhwF4R5d3tT4aQ2F_sYQZBQaH7Q6s1c2B,4.8,4 hours,beginner,0
+docker,Docker Mastery,Udemy,https://www.udemy.com/course/docker-mastery,4.7,13 hours,intermediate,19.99
+sql,SQL for Beginners,Udemy,https://www.udemy.com/course/sql-for-beginners,4.6,8 hours,beginner,19.99
+sql,Complete SQL Bootcamp,Udemy,https://www.udemy.com/course/complete-sql-bootcamp,4.7,12 hours,beginner,19.99
+sql,Advanced SQL Queries,Udemy,https://www.udemy.com/course/advanced-sql-for-data-scientists,4.5,6 hours,advanced,19.99
+mongodb,MongoDB - The Complete Developer Guide,Udemy,https://www.udemy.com/course/mongodb-the-complete-developers-guide,4.6,28 hours,intermediate,19.99
+mongodb,MongoDB Basics,MongoDB University,https://university.mongodb.com/courses/M001/about,4.7,8 weeks,beginner,0
+mongodb,Mongoose & MongoDB,Udemy,https://www.udemy.com/course/mongoose-the-complete-guide,4.6,10 hours,intermediate,19.99
+git,Git & GitHub - Complete Bootcamp,Udemy,https://www.udemy.com/course/git-and-github-bootcamp,4.7,14 hours,beginner,19.99
+git,Pro Git,Pro Git Book (Online),https://git-scm.com/book,4.8,20 hours,intermediate,0
+git,Git Advanced Topics,Atlassian Git Tutorial,https://www.atlassian.com/git/tutorials,4.7,10 hours,advanced,0
+react,React Hooks Masterclass,Web Dev Simplified via YouTube,https://www.youtube.com/playlist?list=PLZlA3vO8w3J5X7Y4s3p9h0w0w2z3c4d5e,4.8,6 hours,intermediate,0
+python,Django for Beginners,Django Girls Tutorial,https://tutorial.djangogirls.org/,4.8,12 hours,beginner,0
+python,Flask Web Development,Miguel Grinberg Tutorial,https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world,4.9,20 hours,intermediate,0
+aws,AWS Lambda in Action,Udemy,https://www.udemy.com/course/aws-lambda-in-action,4.6,8 hours,intermediate,19.99
+kubernetes,Kubernetes for Beginners,Udemy,https://www.udemy.com/course/kubernetes-for-beginners,4.7,12 hours,beginner,19.99
+kubernetes,Learn Kubernetes from Scratch,freeCodeCamp,https://www.freecodecamp.org/news/learn-kubernetes-in-under-4-hours/,4.7,4 hours,beginner,0
+typescript,TypeScript - The Complete Guide,Udemy,https://www.udemy.com/course/typescript-the-complete-developers-guide,4.7,29 hours,intermediate,19.99
+typescript,Learn TypeScript,Microsoft Learn,https://docs.microsoft.com/en-us/learn/typescript/,4.8,15 hours,beginner,0
+vue,Vue.js 3 - Complete Guide,Udemy,https://www.udemy.com/course/vuejs-2-the-complete-guide,4.6,37 hours,intermediate,19.99
+vue,Vue.js Documentation,Vue.js Official Docs,https://vuejs.org/guide/,4.9,20 hours,beginner,0
+angular,Angular - The Complete Guide,Udemy,https://www.udemy.com/course/the-complete-angular-guide,4.6,39 hours,intermediate,19.99
+angular,Learn Angular,Angular Documentation,https://angular.io/docs,4.8,25 hours,beginner,0
+nextjs,Next.js - Complete Guide,Udemy,https://www.udemy.com/course/nextjs-with-react-full-course,4.7,20 hours,intermediate,19.99
+nextjs,Learn Next.js,Vercel Documentation,https://nextjs.org/learn,4.8,15 hours,beginner,0
+java,Java Programming for Beginners,Udemy,https://www.udemy.com/course/java-programming-for-beginners,4.6,14 hours,beginner,19.99
+java,Java - The Complete Guide,Udemy,https://www.udemy.com/course/java-the-complete-guide,4.7,80 hours,beginner,19.99
+spring,Spring Boot - Complete Guide,Udemy,https://www.udemy.com/course/spring-boot-complete,4.7,42 hours,intermediate,19.99
+rest api,REST API Design with Node.js,Udemy,https://www.udemy.com/course/rest-api-design-with-nodejs,4.6,8 hours,intermediate,19.99
+rest api,REST API Best Practices,Microsoft Learn,https://docs.microsoft.com/en-us/learn/modules/create-rest-api-with-http,4.7,6 hours,beginner,0
+graphql,GraphQL - The Complete Guide,Udemy,https://www.udemy.com/course/graphql-the-complete-developers-guide,4.7,29 hours,intermediate,19.99
+graphql,Learn GraphQL,Apollo GraphQL Documentation,https://www.apollographql.com/docs/learn/,4.8,12 hours,beginner,0
+machine learning,Machine Learning A-Z,Udemy,https://www.udemy.com/course/machinelearning,4.7,44 hours,beginner,19.99
+machine learning,Introduction to Machine Learning,Stanford via Coursera,https://www.coursera.org/learn/machine-learning,4.9,11 weeks,beginner,0
+data science,Data Science Professional Certificate,IBM via Coursera,https://www.coursera.org/professional-certificates/ibm-data-science,4.7,11 months,beginner,0
+data science,Python for Data Science,DataCamp,https://www.datacamp.com/courses/intro-to-python-for-data-science,4.8,4 hours,beginner,0
+tensorflow,TensorFlow 2.0 - Complete Guide,Udemy,https://www.udemy.com/course/tensorflow-2-0-complete-guide,4.6,18 hours,intermediate,19.99
+tensorflow,TensorFlow Tutorials,TensorFlow Documentation,https://www.tensorflow.org/tutorials,4.8,20 hours,beginner,0
+agile,Agile Project Management,Google via Coursera,https://www.coursera.org/learn/agile-project-management,4.7,4 weeks,beginner,0
+agile,Scrum Master Certification,Udemy,https://www.udemy.com/course/scrum-master-certification,4.6,6 hours,beginner,19.99
+devops,DevOps for Beginners,Udemy,https://www.udemy.com/course/devops-for-beginners,4.7,12 hours,beginner,19.99
+devops,DevOps Foundations,LinkedIn Learning,https://www.linkedin.com/learning/devops-foundations,4.5,3 hours,beginner,29.99
+testing,Software Testing Fundamentals,Udemy,https://www.udemy.com/course/software-testing-fundamentals,4.6,8 hours,beginner,19.99
+testing,JUnit Testing in Java,Udemy,https://www.udemy.com/course/junit-testing-in-java-step-by-step,4.7,6 hours,intermediate,19.99
+security,Cybersecurity Fundamentals,Google via Coursera,https://www.coursera.org/learn/cybersecurity-fundamentals,4.8,4 weeks,beginner,0
+security,Web Security Basics,OWASP Top 10,https://owasp.org/www-project-top-ten/,4.9,10 hours,intermediate,0
