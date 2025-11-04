@@ -277,3 +277,11 @@ For support and questions:
 ---
 
 **Built with ❤️ for job seekers and career developers**
+"# Terminal 1 - Backend
+cd "d:\ASHWINI\project\resume ai\airesume\backend"
+.\.venv-py312\Scripts\Activate.ps1
+python -m uvicorn app:app --host 127.0.0.1 --port 8080 --reload
+
+# Terminal 2 - Frontend
+cd "d:\ASHWINI\project\resume ai\airesume\frontend"
+npm start"

@@ -205,3 +205,28 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Project Specific
+# Virtual environment
+.venv-py312/
+
+# Database files
+airesume.db
+*.db
+
+# Node modules and package lock
+node_modules/
+package-lock.json
+
+# Uploads directory
+uploads/
+
+# Temporary and backup files
+server_pid.txt
+*.bak
+*_backup*.py
+
+# Test and documentation files (optional - uncomment if you don't want to commit)
+# test_*.py
+# *_REPORT.md
+# *_GUIDE.md

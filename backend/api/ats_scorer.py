@@ -7,11 +7,11 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
 from typing import Dict, Any, Optional
 
-from ..database.connection import get_db
-from ..models.resume import MasterResume, TailoredResume
-from ..models.job_description import JobDescription
-from ..models.user import User
-from ..services.ats_scorer_service import ATSScorerService
+from database.connection import get_db
+from models.resume import MasterResume, TailoredResume
+from models.job_description import JobDescription
+from models.user import User
+from services.ats_scorer_service import ATSScorerService
 
 router = APIRouter()
 

@@ -18,30 +18,23 @@ const useAuthStore = create(
 
           const response = await apiService.auth.login(credentials);
 
-          if (response.success) {
-            const { access_token, user } = response.data;
+          // Backend returns: { access_token, token_type, user }
+          const { access_token, user } = response;
 
-            // Store token and user
-            localStorage.setItem('auth_token', access_token);
+          // Store token and user
+          localStorage.setItem('auth_token', access_token);
 
-            set({
-              user,
-              token: access_token,
-              isAuthenticated: true,
-              isLoading: false,
-            });
+          set({
+            user,
+            token: access_token,
+            isAuthenticated: true,
+            isLoading: false,
+          });
 
-            return { success: true, user };
-          } else {
-            set({ isLoading: false });
-            return { success: false, message: response.message || 'Login failed' };
-          }
+          return { success: true, user };
         } catch (error) {
           set({ isLoading: false });
-          return {
-            success: false,
-            message: error.response?.data?.detail || 'Login failed'
-          };
+          return { success: false, message: response.message || 'Login failed' };
         }
       },
 

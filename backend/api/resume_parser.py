@@ -11,10 +11,10 @@ import os
 import uuid
 from pathlib import Path
 
-from ..database.connection import get_db
-from ..models.resume import MasterResume
-from ..models.user import User
-from ..services.resume_parser_service import ResumeParserService
+from database.connection import get_db
+from models.resume import MasterResume
+from models.user import User
+from services.resume_parser_service import ResumeParserService
 
 router = APIRouter()
 

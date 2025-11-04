@@ -4,7 +4,7 @@ Course model for Dynamic AI Resume Builder
 
 from sqlalchemy import Column, Integer, String, DateTime, DECIMAL, Text
 from sqlalchemy.sql import func
-from ..database.connection import Base
+from database.connection import Base
 
 class Course(Base):
     """

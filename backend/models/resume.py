@@ -5,7 +5,7 @@ Resume models for Dynamic AI Resume Builder
 from sqlalchemy import Column, Integer, String, DateTime, Text, ForeignKey, DECIMAL, JSON
 from sqlalchemy.sql import func
 from sqlalchemy.orm import relationship
-from ..database.connection import Base
+from database.connection import Base
 
 class MasterResume(Base):
     """

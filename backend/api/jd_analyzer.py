@@ -8,10 +8,10 @@ from sqlalchemy.orm import Session
 from typing import Dict, Any, List
 from pydantic import BaseModel
 
-from ..database.connection import get_db
-from ..models.job_description import JobDescription
-from ..models.user import User
-from ..services.jd_analyzer_service import JDAnalyzerService
+from database.connection import get_db
+from models.job_description import JobDescription
+from models.user import User
+from services.jd_analyzer_service import JDAnalyzerService
 
 router = APIRouter()
 

@@ -8,10 +8,10 @@ from sqlalchemy.orm import Session
 from typing import Dict, Any
 from pydantic import BaseModel
 
-from ..database.connection import get_db
-from ..models.resume import MasterResume, TailoredResume
-from ..models.job_description import JobDescription
-from ..models.user import User
+from database.connection import get_db
+from models.resume import MasterResume, TailoredResume
+from models.job_description import JobDescription
+from models.user import User
 
 router = APIRouter()
 

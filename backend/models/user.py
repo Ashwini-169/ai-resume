@@ -5,7 +5,7 @@ User model for Dynamic AI Resume Builder
 from sqlalchemy import Column, Integer, String, DateTime, Boolean
 from sqlalchemy.sql import func
 from sqlalchemy.orm import relationship
-from ..database.connection import Base
+from database.connection import Base
 
 class User(Base):
     """

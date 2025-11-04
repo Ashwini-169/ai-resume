@@ -7,11 +7,11 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
 from typing import Dict, Any, List, Optional
 
-from ..database.connection import get_db
-from ..models.resume import MasterResume
-from ..models.job_description import JobDescription
-from ..models.user import User
-from ..services.gap_analyzer_service import GapAnalyzerService
+from database.connection import get_db
+from models.resume import MasterResume
+from models.job_description import JobDescription
+from models.user import User
+from services.gap_analyzer_service import GapAnalyzerService
 
 router = APIRouter()
 
